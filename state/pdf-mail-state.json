@@ -2,7 +2,7 @@
   "version": 1,
   "chats": {
     "QiKan2026": {
-      "last_message_id": 7577,
+      "last_message_id": 7582,
       "processed": [
         "QiKan2026:7040:AgADiSEAArR7YFQ",
         "QiKan2026:7162:AgAD5CIAAs1rQFU",
@@ -110,7 +110,7 @@
       ]
     },
     "sharebooks4you": {
-      "last_message_id": 13701,
+      "last_message_id": 13710,
       "processed": [
         "xupeng970623@gmail.com||::sharebooks4you:1800158:AgADjx0AAqLXCFc",
         "xupeng970623@gmail.com||::sharebooks4you:1801245:AgADLx8AAnOESFQ",
@@ -159,7 +159,7 @@
       ]
     },
     "kkfxzy": {
-      "last_message_id": 2856,
+      "last_message_id": 2861,
       "processed": [
         "xupeng970623@gmail.com||::kkfxzy:6837:AgADOAcAAkFqAUU",
         "xupeng970623@gmail.com||::kkfxzy:6836:AgADNwcAAkFqAUU",
@@ -236,7 +236,7 @@
       ]
     },
     "magazines_file": {
-      "last_message_id": 18808,
+      "last_message_id": 18880,
       "processed": [
         "wyl20250930@gmail.com||::magazines_file:12232:AgADQB0AArtL-VE",
         "wyl20250930@gmail.com||::magazines_file:12256:AgADqR0AAng4-FE",
@@ -322,7 +322,9 @@
         "wyl20250930@gmail.com||::magazines_file:17148:AgADMh8AAltCaVI",
         "wyl20250930@gmail.com||::magazines_file:17155:AgADQB8AAltCaVI",
         "wyl20250930@gmail.com||::magazines_file:17233:AgADVB8AAvgPgFI",
-        "wyl20250930@gmail.com||::magazines_file:18727:AgADjC8AAuhcaVA"
+        "wyl20250930@gmail.com||::magazines_file:18727:AgADjC8AAuhcaVA",
+        "wyl20250930@gmail.com||::magazines_file:18835:AgADpx4AAqejkFA",
+        "wyl20250930@gmail.com||::magazines_file:18852:AgADAx8AAqejkFA"
       ]
     }
   }
