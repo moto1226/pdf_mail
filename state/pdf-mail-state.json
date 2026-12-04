@@ -2,7 +2,7 @@
   "version": 1,
   "chats": {
     "QiKan2026": {
-      "last_message_id": 7582,
+      "last_message_id": 7584,
       "processed": [
         "QiKan2026:7040:AgADiSEAArR7YFQ",
         "QiKan2026:7162:AgAD5CIAAs1rQFU",
@@ -110,7 +110,7 @@
       ]
     },
     "sharebooks4you": {
-      "last_message_id": 13710,
+      "last_message_id": 13719,
       "processed": [
         "xupeng970623@gmail.com||::sharebooks4you:1800158:AgADjx0AAqLXCFc",
         "xupeng970623@gmail.com||::sharebooks4you:1801245:AgADLx8AAnOESFQ",
@@ -159,7 +159,7 @@
       ]
     },
     "kkfxzy": {
-      "last_message_id": 2861,
+      "last_message_id": 2875,
       "processed": [
         "xupeng970623@gmail.com||::kkfxzy:6837:AgADOAcAAkFqAUU",
         "xupeng970623@gmail.com||::kkfxzy:6836:AgADNwcAAkFqAUU",
@@ -232,11 +232,14 @@
         "xupeng970623@gmail.com||::kkfxzy:9494:AgADVwkAAlgamUc",
         "xupeng970623@gmail.com||::kkfxzy:9495:AgADWAkAAlgamUc",
         "xupeng970623@gmail.com||::kkfxzy:9511:AgADZgkAAlgamUc",
-        "xupeng970623@gmail.com||::kkfxzy:9601:AgADhwkAAn5J6Ec"
+        "xupeng970623@gmail.com||::kkfxzy:9601:AgADhwkAAn5J6Ec",
+        "xupeng970623@gmail.com||::kkfxzy:9741:AgADgQcAAvCUaUQ",
+        "xupeng970623@gmail.com||::kkfxzy:9742:AgADggcAAvCUaUQ",
+        "xupeng970623@gmail.com||::kkfxzy:9813:AgADoxAAAnx9mEQ"
       ]
     },
     "magazines_file": {
-      "last_message_id": 18880,
+      "last_message_id": 18935,
       "processed": [
         "wyl20250930@gmail.com||::magazines_file:12232:AgADQB0AArtL-VE",
         "wyl20250930@gmail.com||::magazines_file:12256:AgADqR0AAng4-FE",
