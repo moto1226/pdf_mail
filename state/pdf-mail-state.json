@@ -2,7 +2,7 @@
   "version": 1,
   "chats": {
     "QiKan2026": {
-      "last_message_id": 7587,
+      "last_message_id": 7592,
       "processed": [
         "QiKan2026:7040:AgADiSEAArR7YFQ",
         "QiKan2026:7162:AgAD5CIAAs1rQFU",
@@ -110,7 +110,7 @@
       ]
     },
     "sharebooks4you": {
-      "last_message_id": 13729,
+      "last_message_id": 13738,
       "processed": [
         "xupeng970623@gmail.com||::sharebooks4you:1800158:AgADjx0AAqLXCFc",
         "xupeng970623@gmail.com||::sharebooks4you:1801245:AgADLx8AAnOESFQ",
@@ -161,7 +161,7 @@
       ]
     },
     "kkfxzy": {
-      "last_message_id": 2877,
+      "last_message_id": 2890,
       "processed": [
         "xupeng970623@gmail.com||::kkfxzy:6837:AgADOAcAAkFqAUU",
         "xupeng970623@gmail.com||::kkfxzy:6836:AgADNwcAAkFqAUU",
@@ -237,11 +237,16 @@
         "xupeng970623@gmail.com||::kkfxzy:9601:AgADhwkAAn5J6Ec",
         "xupeng970623@gmail.com||::kkfxzy:9741:AgADgQcAAvCUaUQ",
         "xupeng970623@gmail.com||::kkfxzy:9742:AgADggcAAvCUaUQ",
-        "xupeng970623@gmail.com||::kkfxzy:9813:AgADoxAAAnx9mEQ"
+        "xupeng970623@gmail.com||::kkfxzy:9813:AgADoxAAAnx9mEQ",
+        "xupeng970623@gmail.com||::kkfxzy:9860:AgADOgwAAqiAqEQ",
+        "xupeng970623@gmail.com||::kkfxzy:9863:AgADOwwAAqiAqEQ",
+        "xupeng970623@gmail.com||::kkfxzy:9866:AgADPAwAAqiAqEQ",
+        "xupeng970623@gmail.com||::kkfxzy:9869:AgADPQwAAqiAqEQ",
+        "xupeng970623@gmail.com||::kkfxzy:9872:AgADPgwAAqiAqEQ"
       ]
     },
     "magazines_file": {
-      "last_message_id": 18960,
+      "last_message_id": 19023,
       "processed": [
         "wyl20250930@gmail.com||::magazines_file:12232:AgADQB0AArtL-VE",
         "wyl20250930@gmail.com||::magazines_file:12256:AgADqR0AAng4-FE",
@@ -330,7 +335,9 @@
         "wyl20250930@gmail.com||::magazines_file:18727:AgADjC8AAuhcaVA",
         "wyl20250930@gmail.com||::magazines_file:18835:AgADpx4AAqejkFA",
         "wyl20250930@gmail.com||::magazines_file:18852:AgADAx8AAqejkFA",
-        "wyl20250930@gmail.com||::magazines_file:18957:AgADfiEAAnZwoVA"
+        "wyl20250930@gmail.com||::magazines_file:18957:AgADfiEAAnZwoVA",
+        "wyl20250930@gmail.com||::magazines_file:18978:AgAD0zIAAivCqVA",
+        "wyl20250930@gmail.com||::magazines_file:19003:AgAD_DMAAivCqVA"
       ]
     }
   }
