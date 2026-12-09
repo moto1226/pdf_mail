@@ -302,7 +302,16 @@ def main() -> None:
             subject = f"{subject_prefix}：{saved_count} 个可下载，{skipped_count} 个已跳过"
         else:
             subject = f"{subject_prefix}：{len(group_files)} 个新文件"
-        send_email(subject, build_text_body(group_files), build_html_body(group_files), mail_to, mail_cc, mail_bcc)
+        try:
+            send_email(
+                subject, build_text_body(group_files), build_html_body(group_files),
+                mail_to, mail_cc, mail_bcc,
+            )
+        except smtplib.SMTPAuthenticationError as exc:
+            raise SystemExit(
+                f"SMTP authentication rejected ({exc.smtp_code}). "
+                "Check SMTP_USERNAME, SMTP_PASSWORD, and the provider's SMTP settings."
+            ) from None
         sent_keys.extend(item["key"] for item in group_files)
         write_sent_keys(sent_keys)
 
